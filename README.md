@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,30:1E3A8A,65:6D28D9,100:0891B2&height=230&section=header&text=Hi,%20I%E2%80%99m%20Buwaneka%20Fernando&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Hi, I’m Buwaneka Fernando" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,30:1E3A8A,65:6D28D9,100:0891B2&height=230&section=header&text=Hi,%20I%E2%80%99m%20Buwaneka%20Fernando&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" />
 
 <br/>
 
