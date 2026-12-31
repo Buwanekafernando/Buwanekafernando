@@ -77,9 +77,9 @@
 
 <img src="https://cdn.simpleicons.org/databricks/FF3621" width="48" height="48" alt="Databricks"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-fabric.svg" width="48" height="48" alt="Microsoft Fabric"/>
+<img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/fabric/fabric.svg" width="48" height="48" alt="Microsoft Fabric"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/power-bi.svg" width="48" height="48" alt="Power BI"/>
+<img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/power-platform/power-bi.svg" width="48" height="48" alt="Power BI"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" width="48" height="48" alt="Apache Spark"/>
 &nbsp;&nbsp;
