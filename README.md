@@ -32,13 +32,19 @@
 
 <div align="center">
 
+## 🌌 Tech Galaxy
+
+<div align="center">
+
 | **Programming Languages** | **Frontend Development** | **Backend Development** | **Databases & Storage** |
 |:---|:---|:---|:---|
 | Python, SQL, Java, JavaScript, TypeScript, Kotlin, R, C++, C, PHP | React.js, HTML5, CSS3, Tailwind CSS, Vite | FastAPI, Node.js, Express.js, Spring Boot, RESTful APIs, OpenAPI, OAuth 2.0, WebSocket | PostgreSQL, MongoDB, MySQL, SQLite, Microsoft SQL Server, Google Cloud Storage |
-| **Artificial Intelligence** | **Data Science & ML** | **Data Engineering** | **Business Intelligence** |
-| Generative AI, Agentic AI, LLMs, Multi-Agent Systems, Prompt Engineering, Gemini API, NLP | Pandas, NumPy, Scikit-learn, TensorFlow, Keras, CNN, Predictive Analytics, Time Series Forecasting | Databricks, Microsoft Fabric, Apache Spark, PySpark, ETL/ELT Pipelines, Data Lakehouse, Data Warehousing | Power BI, Databricks AI/BI Dashboards, AI/BI Genie, DAX, Data Visualization, KPI Analysis |
-| **Cloud & DevOps** | **Data Visualization** | **Tools & Applications** | **Methodologies & Concepts** |
-| Microsoft Azure, AWS, Google Cloud, Docker, Git, GitHub, Vercel | Matplotlib, Plotly, ggplot2, Power BI, Interactive Dashboards | VS Code, Jupyter Notebook, Google Colab, Postman, Figma, Android Studio, RStudio, Cloudinary | Agile, OOP, Data Modeling, Schema Design, Medallion Architecture, Unit Testing, API Integration |
+| **Generative AI & LLMs** | **Agentic AI & Frameworks** | **Machine Learning & Deep Learning** | **AI Platforms & MLOps** |
+| OpenAI API, Google Gemini API, Groq, LLM Integration, Prompt Engineering | LangChain, LangGraph, AI Agents, Multi-Agent Systems, Tool Calling | Scikit-learn, TensorFlow, Keras, CNN, NLP, Predictive Analytics, Time Series Forecasting | Databricks Mosaic AI, Hugging Face, MLflow, Experiment Tracking |
+| **Data Engineering** | **Data Science & Analytics** | **Business Intelligence** | **Data Architecture** |
+| Databricks, Microsoft Fabric, Apache Spark, PySpark, ETL/ELT Pipelines | Pandas, NumPy, Matplotlib, Plotly, ggplot2, dplyr, Statistical Analysis | Power BI, Databricks AI/BI Dashboards, AI/BI Genie, DAX, KPI Analysis | Data Lakehouse, Data Warehousing, Medallion Architecture, Data Modeling, Schema Design |
+| **Cloud Computing** | **DevOps & Version Control** | **Tools & Applications** | **Methodologies & Concepts** |
+| Microsoft Azure, AWS, Google Cloud, Cloudinary, Vercel | Git, GitHub, Docker, Version Control | VS Code, Jupyter Notebook, Google Colab, Postman, Figma, Android Studio, RStudio | Agile, Object-Oriented Programming, Unit Testing, API Integration, Root Cause Analysis |
 
 </div>
 
@@ -73,30 +79,37 @@
 
 <br/><br/>
 
-### Generative AI & Large Language Models
+### Generative AI & Agentic AI
 
-<img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48" alt="Google Gemini"/>
+<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/openai.png" width="48" height="48" alt="OpenAI"/>
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/openai/FFFFFF" width="48" height="48" alt="OpenAI"/>
+<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-svg/icons/gemini-color.svg" width="48" height="48" alt="Google Gemini"/>
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude"/>
+<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-svg/icons/groq.svg" width="48" height="48" alt="Groq"/>
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/meta/0467DF" width="48" height="48" alt="Meta Llama"/>
+<img src="https://cdn.simpleicons.org/databricks/FF3621" width="48" height="48" alt="Databricks Mosaic AI"/>
 &nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/mlflow/0194E2" width="48" height="48" alt="MLflow"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/langchain/1CBAA0" width="48" height="48" alt="LangChain"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/langgraph/1CBAA0" width="48" height="48" alt="LangGraph"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agentic%20AI-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-1E40AF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Multi--Agent%20Systems-059669?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OpenAI-10A37F?style=for-the-badge" alt="OpenAI"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq"/>
+<img src="https://img.shields.io/badge/Mosaic%20AI-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Mosaic AI"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Prompt%20Engineering-9333EA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM%20Integration-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Tool%20Calling-EA580C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-0F766E?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph"/>
 
 <br/>
 
