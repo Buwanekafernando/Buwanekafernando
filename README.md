@@ -73,6 +73,33 @@
 
 <br/><br/>
 
+### Generative AI & Large Language Models
+
+<img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48" alt="Google Gemini"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/openai/FFFFFF" width="48" height="48" alt="OpenAI"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/meta/0467DF" width="48" height="48" alt="Meta Llama"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic%20AI-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-1E40AF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multi--Agent%20Systems-059669?style=for-the-badge"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Prompt%20Engineering-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM%20Integration-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Tool%20Calling-EA580C?style=for-the-badge"/>
+
+<br/>
+
 ### Data Engineering & Business Intelligence
 
 <img src="https://cdn.simpleicons.org/databricks/FF3621" width="48" height="48" alt="Databricks"/>
